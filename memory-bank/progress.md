@@ -1,6 +1,6 @@
 # Progreso — TrackFlow
 
-Última actualización: 2026-10-30
+Última actualización: 2026-12-28
 
 ## Estado actual
 
@@ -16,10 +16,11 @@ Fase de cimientos. El repositorio tiene contexto e infraestructura para agentes,
 - [x] Skill `delivery-check` con script de comprobación.
 - [x] `CONTEXT.md` y `CONTEXT.es.md` sustituidos por el briefing de TrackFlow en inglés y español.
 - [x] `.gitignore` añadido.
+- [x] Propuesta de arquitectura del backend redactada en `docs/ARCHITECTURE_PROPOSAL.md`.
 
 ## En curso
 
-- Nada en curso.
+- Revisión de la propuesta de arquitectura por parte del CTO.
 
 ## Próximos pasos
 
@@ -48,3 +49,4 @@ Ninguna que bloquee el trabajo.
 | --- | --- |
 | 2026-10-30 | Creada la infraestructura de agentes del monorepo. |
 | 2026-10-30 | Resueltas las discrepancias del briefing y añadidos `CONTEXT` y `.gitignore`. |
+| 2026-12-28 | Propuesta de arquitectura del backend: API única con módulos por dominio. |
